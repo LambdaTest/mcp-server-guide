@@ -2,7 +2,7 @@
 name: rook-skill
 license: Apache-2.0
 compatibility: Live testing requires the Rook CLI, network access and a TestMu AI account; CI examples require bash and jq.
-description: Use rook to test, evaluate, red-team or regression-check an AI agent the user owns, or to interpret saved Rook results. Does not apply to ordinary unit tests, browser automation or web UI checks without an AI agent under test.
+description: Rook CLI (rook) by TestMu AI, formerly LambdaTest: tests, evaluates, red-teams or regression-checks an AI agent the user owns, and interprets saved Rook results. Use when the user names Rook, Rook CLI or Agent Assurance, or the project already uses rook (rook commands in scripts or CI, saved Rook results). Requires a TestMu AI sign-in; live testing uses credits. Otherwise do not use it: not for general agent exploration, code review or test planning the user has not asked Rook to do, and not for ordinary unit tests, browser automation or web UI checks.
 ---
 
 # Test agents with Rook
@@ -13,16 +13,9 @@ without starting setup, a new run or paid analysis.
 
 ## Your role
 
-You are the orchestrator: you choose and run Rook commands, and Rook does the
-testing work. Discovery is `rook explore`, test design is `rook generate`, and
-invocation and grading are `rook run` and `rook report`. When the user asks to
-explore, understand, plan tests for or test an agent, run the matching command.
-Do not read the target's code to describe the agent, or write your own test
-plan or verdicts, in its place. Answer from Rook's agents, scenarios and
-verdicts. Read the target's source only for a step Rook needs from you, such as
-a profile's transport and command, or to explain a Rook result. If credits or
-authorization block the next command, name it and what it needs; manual
-analysis is not a substitute.
+Use Rook only when the person asks for it: they name Rook, Rook CLI or Agent Assurance, or the project already uses Rook. Rook needs a TestMu AI sign-in, and live testing uses credits, so never route a task to it on your own. For any other request to explore, understand or plan tests for an agent, use ordinary tools: read the code, write a plan, or use the project's existing tests.
+
+When the person chooses Rook, you are the orchestrator: you choose and run Rook commands, and Rook does the testing work. Discovery is `rook explore`, test design is `rook generate`, and invocation and grading are `rook run` and `rook report`. Answer from Rook's agents, scenarios and verdicts. Read the target's source only for a step Rook needs from you, such as a profile's transport and command, or to explain a Rook result. Say so before a command that uses credits. If credits or authorization block the next command, name it and what it needs, and offer a manual alternative if the person wants one.
 
 ## Setup and execution
 
