@@ -2,7 +2,7 @@
 name: rook-skill
 license: Apache-2.0
 compatibility: Live testing requires the Rook CLI, network access and a TestMu AI account; CI examples require bash and jq.
-description: Rook CLI (rook) by TestMu AI, formerly LambdaTest: tests, evaluates, red-teams or regression-checks an AI agent the user owns, and interprets saved Rook results. Use when the user names Rook, Rook CLI or Agent Assurance, or the project already uses rook (rook commands in scripts or CI, saved Rook results). Requires a TestMu AI sign-in; live testing uses credits. Otherwise do not use it: not for general agent exploration, code review or test planning the user has not asked Rook to do, and not for ordinary unit tests, browser automation or web UI checks.
+description: "Rook CLI (rook) by TestMu AI, formerly LambdaTest: tests, evaluates, red-teams or regression-checks an AI agent the user owns, and interprets saved Rook results. Use when the user names Rook, Rook CLI or Agent Assurance, or the project already uses rook (rook commands in scripts or CI, saved Rook results). Requires a TestMu AI sign-in; live testing uses credits. Otherwise do not use it: not for general agent exploration, code review or test planning the user has not asked Rook to do, and not for ordinary unit tests, browser automation or web UI checks."
 ---
 
 # Test agents with Rook
