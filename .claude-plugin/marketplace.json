@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "testmu-ai",
-  "description": "TestMu AI (formerly LambdaTest) plugins for Claude Code: Kane CLI for browser and mobile testing, Rook for testing AI agents, and the TestMu AI MCP server",
+  "description": "TestMu AI (formerly LambdaTest) plugins for coding agents: Kane CLI for browser and mobile testing, Rook for testing AI agents, and the TestMu AI MCP server",
   "owner": {
     "name": "TestMu AI (formerly LambdaTest)",
     "email": "support@testmuai.com"
