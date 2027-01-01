@@ -20,7 +20,7 @@
 // Needs Node.js 22+ (npx) and uv (uvx) for the Python servers.
 
 import { spawn } from "node:child_process";
-import { readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readFileSync, realpathSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -57,11 +57,24 @@ function serverCommand(s) {
   throw new Error(`unknown runner ${s.runner} for ${s.server}`);
 }
 
+// Run npx's own script with this Node binary instead of the `npx` shim, so no shell is involved on any OS
+// (on Windows the shim is npx.cmd, which Node only starts through a shell).
+function npxCommand() {
+  const bin = dirname(realpathSync(process.execPath));
+  const candidates = [
+    join(bin, "node_modules", "npm", "bin", "npx-cli.js"), // Windows
+    join(bin, "..", "lib", "node_modules", "npm", "bin", "npx-cli.js"), // macOS, Linux
+  ];
+  const cli = candidates.find((c) => existsSync(c));
+  return cli ? [process.execPath, [cli]] : ["npx", []];
+}
+
 function toolsList(s) {
   // The first run downloads each server, which can take longer than the Inspector's 15 s default.
   const args = ["-y", INSPECTOR, "--cli", ...serverCommand(s), "--method", "tools/list", "--connect-timeout", "180000"];
   return new Promise((resolve, reject) => {
-    const p = spawn("npx", args, { env, stdio: ["ignore", "pipe", "pipe"], shell: process.platform === "win32" });
+    const [cmd, pre] = npxCommand();
+    const p = spawn(cmd, [...pre, ...args], { env, stdio: ["ignore", "pipe", "pipe"] });
     let stdout = "";
     let stderr = "";
     p.stdout.on("data", (d) => (stdout += d));
