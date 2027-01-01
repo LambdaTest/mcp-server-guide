@@ -1,0 +1,17 @@
+[
+  { "server": "Firecrawl (no API key)", "runner": "npx", "package": "firecrawl-mcp", "version": "3.42.0" },
+  { "server": "Desktop Commander", "runner": "npx", "package": "@wonderwhy-er/desktop-commander", "version": "0.3.5" },
+  { "server": "Mobile MCP", "runner": "npx", "package": "@mobilenext/mobile-mcp", "version": "1.0.21" },
+  { "server": "Chrome DevTools MCP", "runner": "npx", "package": "chrome-devtools-mcp", "version": "1.15.0" },
+  { "server": "Everything", "runner": "npx", "package": "@modelcontextprotocol/server-everything", "version": "2.4.1" },
+  { "server": "Shopify Dev MCP", "runner": "npx", "package": "@shopify/dev-mcp", "version": "1.19.3" },
+  { "server": "Playwright MCP", "runner": "npx", "package": "@playwright/mcp", "version": "0.0.86" },
+  { "server": "Filesystem", "runner": "npx", "package": "@modelcontextprotocol/server-filesystem", "version": "2.4.2", "args": ["{tmpdir}"] },
+  { "server": "Memory", "runner": "npx", "package": "@modelcontextprotocol/server-memory", "version": "2.2.3" },
+  { "server": "MCP Selenium", "runner": "npx", "package": "@angiejones/mcp-selenium", "version": "0.2.3" },
+  { "server": "Git", "runner": "uvx", "package": "mcp-server-git", "version": "2026.12.5" },
+  { "server": "Context7 (local)", "runner": "npx", "package": "@upstash/context7-mcp", "version": "4.9.7" },
+  { "server": "Time", "runner": "uvx", "package": "mcp-server-time", "version": "2026.12.5", "args": ["--local-timezone", "Etc/UTC"] },
+  { "server": "Sequential Thinking", "runner": "npx", "package": "@modelcontextprotocol/server-sequential-thinking", "version": "2.2.1" },
+  { "server": "Fetch", "runner": "uvx", "package": "mcp-server-fetch", "version": "2026.12.5" }
+]

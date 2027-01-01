@@ -1,0 +1,16 @@
+server,package,version,tools,definition_bytes,measured_on,dependencies_as_of
+Firecrawl (no API key),firecrawl-mcp,3.42.0,28,98311,2026-12-08,2026-12-08
+Desktop Commander,@wonderwhy-er/desktop-commander,0.3.5,25,53574,2026-12-08,2026-12-08
+Mobile MCP,@mobilenext/mobile-mcp,1.0.21,36,34701,2026-12-08,2026-12-08
+Chrome DevTools MCP,chrome-devtools-mcp,1.15.0,33,32406,2026-12-08,2026-12-08
+Everything,@modelcontextprotocol/server-everything,2.4.1,17,27242,2026-12-08,2026-12-08
+Shopify Dev MCP,@shopify/dev-mcp,1.19.3,5,26552,2026-12-08,2026-12-08
+Playwright MCP,@playwright/mcp,0.0.86,25,21199,2026-12-08,2026-12-08
+Filesystem,@modelcontextprotocol/server-filesystem,2.4.2,16,19651,2026-12-08,2026-12-08
+Memory,@modelcontextprotocol/server-memory,2.2.3,9,15474,2026-12-08,2026-12-08
+MCP Selenium,@angiejones/mcp-selenium,0.2.3,18,9690,2026-12-08,2026-12-08
+Git,mcp-server-git,2026.12.5,14,9568,2026-12-08,2026-12-08
+Context7 (local),@upstash/context7-mcp,4.9.7,2,5895,2026-12-08,2026-12-08
+Time,mcp-server-time,2026.12.5,3,4291,2026-12-08,2026-12-08
+Sequential Thinking,@modelcontextprotocol/server-sequential-thinking,2.2.1,1,2801,2026-12-08,2026-12-08
+Fetch,mcp-server-fetch,2026.12.5,1,1449,2026-12-08,2026-12-08
