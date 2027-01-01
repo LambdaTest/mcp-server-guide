@@ -36,14 +36,14 @@ The script writes a CSV with the same columns as the published one and prints a 
 The server versions are pinned, but three things can still change the bytes:
 
 - **Dependencies.** A pinned server can pull newer dependencies. For the Python servers (Git, Time, Fetch), a newer pydantic changes the generated `inputSchema`: on December 31, 2026, Fetch measured 1,332 bytes with that day's dependencies and 1,449 with `--as-of 2026-12-09`. Use `--as-of` to compare with an earlier run.
-- **Operating system.** Desktop Commander describes the machine it runs on ("Running on macOS. Default shell: /bin/zsh" plus OS-specific notes), so its size depends on the OS. The published 53,574 bytes is Linux (confirmed on a TestMu Embody Ubuntu machine, below); on macOS the same version measures 53,645.
+- **Operating system.** Desktop Commander describes the machine it runs on ("Running on macOS. Default shell: /bin/zsh" plus OS-specific notes), so its size depends on the OS. The published 53,574 bytes is Linux (confirmed on a [TestMu Embody](https://www.testmuai.com/embody/) Ubuntu machine, below); on macOS the same version measures 53,645.
 - **Time zone.** The Time server writes the machine's local time zone into its descriptions, so `servers.json` starts it with `--local-timezone Etc/UTC`.
 
 ## Check of the published run
 
 `node measure.mjs --as-of 2026-12-09` was re-run twice after publication:
 
-- January 1, 2027, on Linux: a [TestMu Embody](https://embody.lambdatest.com) Ubuntu 24.04.5 machine (Node.js 22.14.0), leased for the run, with `measure.mjs` and `servers.json` copied onto it and uv installed there. All 15 published sizes reproduced exactly, tool counts included, Desktop Commander's Linux 53,574 bytes among them.
+- January 1, 2027, on Linux: a [TestMu Embody](https://www.testmuai.com/embody/) Ubuntu 24.04.5 machine (Node.js 22.14.0), leased for the run, with `measure.mjs` and `servers.json` copied onto it and uv installed there. All 15 published sizes reproduced exactly, tool counts included, Desktop Commander's Linux 53,574 bytes among them.
 - December 31, 2026, on macOS (Node.js 22.24.0): 14 of 15 exactly. The fifteenth, Desktop Commander, measured 53,645 bytes because of its macOS text (see above).
 
 ## Cite
